@@ -1,11 +1,12 @@
 # SkyWatch 👁️
 
 > **Lightweight real-time monitoring dashboard for Python bots and processes**
+> 🚧 **Concept / design document** — the code for this project is not published yet. This README describes the target design.
 
 [![Python](https://img.shields.io/badge/Python-3.12-3572A5?style=flat-square)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?style=flat-square)](https://fastapi.tiangolo.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Design_stage-yellow?style=flat-square)]()
 
 SkyWatch is a minimal process supervision tool for Python bots running in production. Real-time dashboard via WebSocket: per-process CPU/RAM, live structured logs, configurable alerts, auto-restart on crash. Designed to run on a 512MB VPS. Zero frontend dependencies.
 
